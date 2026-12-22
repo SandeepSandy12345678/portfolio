@@ -1,0 +1,103 @@
+{
+  "Navigation": {
+    "Home": "ホーム",
+    "About": "経歴",
+    "Skills": "スキル",
+    "Projects": "プロジェクト",
+    "Contact": "お問い合わせ"
+  },
+  "Hero": {
+    "Badge": "ソフトウェアエンジニア",
+    "Title": "スケーラブルな <lineBreak></lineBreak> <highlight>{span}</highlight> を",
+    "TitleSpan": "創り出す",
+    "Description": "<bold>{company}</bold> のソフトウェアエンジニア、<bold>{name}</bold> です。Webアプリケーション、モダンJavaScriptライブラリ・フレームワーク（React、Next.js、Vue 3）、WordPress CMS開発において <bold>{years}</bold> の実務経験があります。",
+    "ViewWork": "実績を見る",
+    "ContactMe": "お問い合わせ",
+    "VisualCard1": "ソフトウェアエンジニア",
+    "VisualCard2": "モダンUI・設計",
+    "Location": "インド・ベンガルール"
+  },
+  "Skills": {
+    "Title": "テクニカル <highlight>{span}</highlight>",
+    "TitleSpan": "スキル",
+    "Subtitle": "4.8年以上の実務経験で培ったフロントエンド、バックエンド、データベース、ライブラリ・フレームワーク、ツール群の総合一覧です。",
+    "ImpactTitle": "プロフェッショナルな実績",
+    "Impact1": "10以上のWebアプリ",
+    "Impact2": "8以上のWordPressサイト",
+    "Impact3": "4.8年の実務経験",
+    "Impact4": "SEO・性能 40%向上",
+    "CatFrontEnd": "フロントエンド",
+    "CatBackEndDatabase": "バックエンド & データベース",
+    "CatLanguages": "開発言語",
+    "CatFrameworks": "ライブラリ・フレームワーク",
+    "CatUILibraries": "UIライブラリ",
+    "CatStateManagement": "状態管理",
+    "CatIntegrationTools": "連携・ツール",
+    "CatCMS": "CMS"
+  },
+  "Experience": {
+    "Title": "プロフェッショナルな <highlight>{span}</highlight>",
+    "TitleSpan": "歩み",
+    "Subtitle": "スケーラブルなWebソリューションとシステム開発における4.8年間の歩み。",
+    "Role": "ソフトウェアエンジニア",
+    "Company": "Nichi-in Software Solutions Pvt. Ltd",
+    "Period": "2022年 - 現在 (4.8年)",
+    "Description": "日系およびグローバルクライアント向けのフロントエンド設計、再利用可能コンポーネント開発、REST API統合、性能最適化を主導。",
+    "Highlight1": "React.js、Next.js、Vue 3を用いて10件以上の複雑なWebアプリを開発",
+    "Highlight2": "SEOと表示速度を極限まで最適化した8件以上のカスタムWordPressサイトを構築",
+    "Highlight3": "日系顧客（日立、ニチリン、テレネット、JCCIC、JCCIB、NDR、チャンセリー等）と緊密に連携し高品質な本番モジュールを提供",
+    "Highlight4": "多言語対応（i18n）、PWAオフライン対応を導入し、SEO/AEOスコアおよびWeb Vitalsを40%改善",
+    "EducationTitle": "学歴",
+    "EducationDegree": "コンピュータ応用学士 (BCA)",
+    "EducationCollege": "KLE Society’s S Nijalingappa College (ベンガルール)",
+    "EducationPeriod": "2018年 - 2021年 | CGPA: 7.6"
+  },
+  "Portfolio": {
+    "Title": "注目の <highlight>{span}</highlight>",
+    "TitleSpan": "プロジェクト",
+    "Subtitle": "フロントエンド設計、UI/UX実装、API統合を担った主要プロダクト一覧です。",
+    "TypeClient": "クライアント",
+    "TypeClients": "クライアント",
+    "TypeProduct": "自社開発",
+
+    "ClientNichirin": "ニチリン (Nichirin)",
+    "ProjectMesName": "スマート製造実行システム (MES) ＆ コントロールカードポータル",
+    "ProjectMesDesc": "自動車ホース組立製造ライン向けの産業用コントロールカードデジタルシステム（Next.js App Router、TypeScript、Tailwind CSS）。現場監督者や品質監査員向けに複数ステップの工程ルーティング、設備・作業員のライン割り当て、リアルタイム目標開始時間追跡、歩留まり分析を可視化。",
+
+    "ClientNdr": "Naraiseki",
+    "ProjectTourismName": "観光Webアプリ (奈良、御所、葛城修験、香芝)",
+    "ProjectTourismDesc": "Next.jsとReactで構築された観光プラットフォーム。ジオフェンシング技術を用いたリアルタイム位置情報追跡により、設定半径進入時にツアー進行をアンロック。AR記念碑閲覧、ブックマーク、プロフィール管理、PWAオフライン対応を搭載。",
+
+    "ClientTransmieux": "Transmieux",
+    "ProjectFlyerName": "チラシ配信管理システム",
+    "ProjectFlyerDesc": "ベンダー登録・更新用、管理者向けベンダー統括用、エンドユーザー向けチラシ閲覧・トランザクション処理用の3つの独立Webアプリから構成されるチラシ配信スイート。Stripe決済対応。",
+
+    "ClientHitachiTelenet": "日立 ＆ テレネット (Hitachi & Telenet)",
+    "ProjectShelterName": "避難所管理システム",
+    "ProjectShelterDesc": "OCR/QRコードスキャンによる安全な避難者情報の照会、Mapboxによる避難所および周辺施設の地図可視化、多言語翻訳サポート、ハンズフリーの音声認識入力機能を備えた総合避難所管理Webアプリ。2社向けに統合開発。",
+
+    "ClientChancery": "ザ・チャンセリー ホテル (バンガロール)",
+    "ProjectChanceryName": "チャンセリーホテル予約システム",
+    "ProjectChanceryDesc": "管理者、スタッフ、顧客・ゲストのマルチロールアクセス、リアルタイム空室カレンダー、顧客登録、客室・宿泊プラン管理、フォームバリデーションを備えたホテル予約プラットフォーム。",
+
+    "ClientProduct": "マルチホテル予約プロダクト開発",
+    "ProjectMultiHotelName": "マルチホテル総合予約プラットフォーム",
+    "ProjectMultiHotelDesc": "複数ホテルの空室・宿泊プランを横断比較・予約できるマルチテナント型プラットフォーム。Vue 3、Pinia、PrimeVueを採用し、マルチロールRBAC、動的カレンダー、高コンバージョンな決済フローを構築。",
+
+    "ClientWordPress": "JCCIC、JCCIB、SHI、チャンセリー、NDR、ならいせき、エナジック",
+    "ProjectWordPressName": "WordPress CMS ＆ 企業Webサイト (8サイト以上)",
+    "ProjectWordPressDesc": "JCCIC、JCCIB、SHI、チャンセリー、NDR、ならいせき、エナジック等の主要顧客向けに8件以上のWordPress CMSを構築・保守。オリジナルテーマ開発、ACF、Elementor、カスタム投稿タイプ、SEO最適化、表示速度チューニングを徹底。"
+  },
+  "Footer": {
+    "Tagline": "ソフトウェアエンジニア | 4.8年の経験 | React.js、Next.js、Vue 3、Node.js、Express.js、MongoDB (NoSQL)、WordPress CMS",
+    "QuickLinks": "クイックリンク",
+    "GetInTouch": "お問い合わせ",
+    "ContactText": "新規プロジェクトのご相談、フロントエンド開発、技術協力など、いつでもお気軽にご連絡ください。",
+    "EmailLabel": "メール",
+    "PhoneLabel": "電話番号",
+    "LocationLabel": "所在地",
+    "LocationValue": "インド・カルナータカ州ベンガルール (560085)",
+    "Copyright": "© {year} Sandeep R. 無断転載を禁じます。",
+    "BuiltWith": "Next.js ＆ React で設計・構築"
+  }
+}

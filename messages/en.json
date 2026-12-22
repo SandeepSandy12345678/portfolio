@@ -1,0 +1,103 @@
+{
+  "Navigation": {
+    "Home": "Home",
+    "About": "About",
+    "Skills": "Skills",
+    "Projects": "Projects",
+    "Contact": "Contact"
+  },
+  "Hero": {
+    "Badge": "Software Engineer",
+    "Title": "Crafting Scalable <lineBreak></lineBreak> <highlight>{span}</highlight>",
+    "TitleSpan": "Web Experiences",
+    "Description": "I'm <bold>{name}</bold>, a Software Engineer at <bold>{company}</bold> with <bold>{years}</bold> of experience in building modern web applications, JavaScript libraries & frameworks, and WordPress CMS.",
+    "ViewWork": "View Projects",
+    "ContactMe": "Contact Me",
+    "VisualCard1": "Software Engineer",
+    "VisualCard2": "Modern UI & Architecture",
+    "Location": "Bengaluru, India"
+  },
+  "Skills": {
+    "Title": "Technical <highlight>{span}</highlight>",
+    "TitleSpan": "Skills",
+    "Subtitle": "A comprehensive breakdown of technical skills, libraries, frameworks, and modern tools mastered across 4.8 years of engineering.",
+    "ImpactTitle": "Professional Impact & Milestones",
+    "Impact1": "10+ Web Applications",
+    "Impact2": "8+ WordPress Sites",
+    "Impact3": "4.8 Years Experience",
+    "Impact4": "40% Performance & SEO Boost",
+    "CatFrontEnd": "Front-End",
+    "CatBackEndDatabase": "Back-End & Database",
+    "CatLanguages": "Languages",
+    "CatFrameworks": "Libraries & Frameworks",
+    "CatUILibraries": "UI Libraries",
+    "CatStateManagement": "State Management",
+    "CatIntegrationTools": "Integration / Tools",
+    "CatCMS": "CMS"
+  },
+  "Experience": {
+    "Title": "Professional <highlight>{span}</highlight>",
+    "TitleSpan": "Journey",
+    "Subtitle": "4.8 years of crafting scalable solutions, modern web apps, and digital platforms.",
+    "Role": "Software Engineer",
+    "Company": "Nichi-in Software Solutions Pvt. Ltd",
+    "Period": "2022 - Present (4.8 Years)",
+    "Description": "Leading frontend architecture, UI/UX implementation, REST API integration, and performance optimization for web applications and WordPress solutions.",
+    "Highlight1": "Developed 10+ complex web applications using React.js, Next.js, and Vue 3",
+    "Highlight2": "Architected 8+ custom WordPress sites with custom themes, ACF, and optimized SEO",
+    "Highlight3": "Collaborated with Japanese & international clients (Hitachi, Nichirin, Telenet, JCCIC, JCCIB, NDR, Chancery) delivering production-ready modules",
+    "Highlight4": "Implemented robust internationalization (i18n), PWA capabilities, and boosted SEO/AEO scores by 40%",
+    "EducationTitle": "Education",
+    "EducationDegree": "Bachelor of Computer Application (BCA)",
+    "EducationCollege": "KLE Society’s S Nijalingappa College, Bengaluru",
+    "EducationPeriod": "2018 - 2021 | CGPA - 7.6"
+  },
+  "Portfolio": {
+    "Title": "Featured <highlight>{span}</highlight>",
+    "TitleSpan": "Projects",
+    "Subtitle": "Production web applications and CMS platforms engineered with clean, scalable architectures.",
+    "TypeClient": "Client",
+    "TypeClients": "Clients",
+    "TypeProduct": "Product",
+
+    "ClientNichirin": "Nichirin",
+    "ProjectMesName": "Smart Manufacturing Execution System (MES) & Control Card Portal",
+    "ProjectMesDesc": "Industrial Control Card Digital System web application built with Next.js, React, TypeScript, and Tailwind CSS for automotive hose assembly manufacturing. The platform enables shop-floor supervisors and quality auditors to configure multi-step work order routing, perform machine/operator line allocation, track real-time target start times, and monitor yield analytics.",
+
+    "ClientNdr": "Naraiseki",
+    "ProjectTourismName": "Tourism Web App (Nara, Gose, Katsuragi-Shugen & Kashiba)",
+    "ProjectTourismDesc": "Tourism web application (Nara, Gose, Katsuragi-Shugen & Kashiba) built with Next.js and React. Users can register via email or social accounts and explore tour locations on an interactive map. The app uses live location tracking to detect when users enter a predefined radius at tour points, allowing them to progress through the tour. Features include AR monument viewing, bookmarking tour points, and profile management.",
+
+    "ClientTransmieux": "Transmieux",
+    "ProjectFlyerName": "Flyer Delivery Management System",
+    "ProjectFlyerDesc": "Flyer delivery web application comprising three distinct applications: Vendor Application for vendor registration and updates, Admin Application for vendor management, and End User Application for receiving flyers and managing user details along with transactions.",
+
+    "ClientHitachiTelenet": "Hitachi & Telenet",
+    "ProjectShelterName": "Shelter Management System",
+    "ProjectShelterDesc": "The enhanced Next.js application for managing evacuation centers incorporates OCR and QR scanning functionalities to access user information securely. Map integration provides visual representations of center locations and nearby facilities. Translation support enables users to interact with the application in their preferred language. Speech recognition technology is used for hands-free form handling, improving accessibility and convenience.",
+
+    "ClientChancery": "The Chancery Hotel, Bangalore",
+    "ProjectChanceryName": "Chancery Booking System",
+    "ProjectChanceryDesc": "A hotel booking platform with features like multi-role access (Hotel Admin/Staff, Customer/Guest), live availability calendar, customer registration, room and plan management, and secure booking flow. The application uses state management, form validation, and modular components to ensure a clean and scalable architecture.",
+
+    "ClientProduct": "Product Development",
+    "ProjectMultiHotelName": "Multi-Hotel Reservation Platform",
+    "ProjectMultiHotelDesc": "Architected with a scalable multi-tenant hotel reservation platform enabling users to search, compare, and book accommodations across multiple properties. Integrated multi-role RBAC (Super Admin, Hotel Admin/Staff, Customer/Guest), dynamic live-availability calendars, rate plan configuration, and high-conversion checkout workflows with centralized state management.",
+
+    "ClientWordPress": "JCCIC, JCCIB, SHI, Chancery, NDR, Naraiseki, Enagic",
+    "ProjectWordPressName": "WordPress CMS & Company Websites",
+    "ProjectWordPressDesc": "Successfully developed and maintained 8+ WordPress CMS spanning various domains, focusing on custom theme development, plugin integration, and performance tuning for prominent clients including JCCIC, JCCIB, SHI, Chancery, NDR, Naraiseki, and Enagic. Hands-on experience with block editor, Elementor, custom post types, and advanced custom fields (ACF) to create flexible, responsive, and SEO-friendly web solutions."
+  },
+  "Footer": {
+    "Tagline": "Software Engineer | 4.8 Years of Experience | React.js, Next.js, Vue 3, Node.js, Express.js, MongoDB (NoSQL), WordPress CMS.",
+    "QuickLinks": "Quick Links",
+    "GetInTouch": "Get in Touch",
+    "ContactText": "I'm always open to discussing new projects, frontend engineering opportunities, or technical collaborations.",
+    "EmailLabel": "Email",
+    "PhoneLabel": "Phone",
+    "LocationLabel": "Location",
+    "LocationValue": "Bengaluru-560085, Karnataka, India",
+    "Copyright": "© {year} Sandeep R. All rights reserved.",
+    "BuiltWith": "Designed & Built with Next.js & React"
+  }
+}
